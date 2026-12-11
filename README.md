@@ -53,8 +53,8 @@ However, cross-tabulation exposed several zero-frequency cells and sparse observ
 Before fitting the final estimators, the dataset was partitioned into an 80% training set and a 20% validation test set to measure out-of-sample performance.
 
 * **Predictive Capability:** On the actual unlogged price scale, the generalized final model yields an adjusted $R^2$ ranging stably between **35% and 50%**. Out-of-sample metrics generally tracked within 5% of in-sample statistics, demonstrating strong predictive stability on unseen data.
-* **Model Limits:** Performance degradation and extreme variance occur gauges around rare vintage assets, ultra-niche independent manufacturers, and museum-grade collector pieces whose values transcend standardized physical dimensions.
-* **Factor Retention Strategy:** Structurally insignificant factor sub-dummies (e.g., `Smartwatch` under the movement variable) were explicitly retained to prevent information loss and preserve the mathematical integrity of sister levels within that categorical group.
+* **Model Limits:** Performance degradation and extreme variance occur around rare vintage assets, ultra-niche independent manufacturers, and museum-grade collector pieces whose values transcend standardized physical dimensions.
+* **Factor Retention Strategy:** Statistically insignificant factor levels (e.g., Smartwatch under the movement variable) were retained to preserve the reference category and keep the interpretation of the remaining levels intact.
 
 ---
 
